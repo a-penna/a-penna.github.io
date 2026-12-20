@@ -13,7 +13,7 @@
 
 ## 1. Chi gestisce i tuoi dati
 
-SwimClarity, precedentemente chiamata Swimetrics, è sviluppata da Alessandro Penna, sviluppatore indipendente e persona fisica con sede in Italia, titolare del trattamento.
+SwimClarity è sviluppata da Alessandro Penna, sviluppatore indipendente e persona fisica con sede in Italia, titolare del trattamento.
 
 Per qualsiasi domanda sulla privacy puoi scrivere a [alessandro_penna@icloud.com](mailto:alessandro_penna@icloud.com).
 

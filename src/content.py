@@ -48,8 +48,7 @@ APPS = [
         app_langs=DOC_LANGS,
     ),
     dict(
-        # Rinominata da Swimetrics (2026-11): lo slug resta, l'app e version.json lo usano.
-        slug="swimetrics", name="SwimClarity", year=2026,
+        slug="swimclarity", name="SwimClarity", year=2026,
         appstore="https://apps.apple.com/app/id6761785509",
         c1="#0369a1", c2="#38bdf8",
         cat={"en": "Sports", "it": "Sport"},
