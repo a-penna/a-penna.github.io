@@ -13,7 +13,7 @@ The site is available in English and Italian. Privacy policies are published in 
 | **Girostella** | Game · Arcade | [Info & privacy](https://a-penna.github.io/apps/girostella/) |
 | **GPLive** | Navigation · Italy only | [Info & privacy](https://a-penna.github.io/apps/gplive/) |
 | **SigLume** | Productivity | [Info & privacy](https://a-penna.github.io/apps/siglume/) |
-| **Swimetrics** | Sports | [Info & privacy](https://a-penna.github.io/apps/swimetrics/) |
+| **SwimClarity** (formerly Swimetrics) | Sports | [Info & privacy](https://a-penna.github.io/apps/swimetrics/) |
 | **IronMeasure** | Health & Fitness | [Info & privacy](https://a-penna.github.io/apps/ironmeasure/) |
 | **ID to PDF** | Utilities | [Info & privacy](https://a-penna.github.io/apps/id-to-pdf/) |
 

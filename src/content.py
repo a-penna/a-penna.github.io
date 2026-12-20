@@ -48,13 +48,14 @@ APPS = [
         app_langs=DOC_LANGS,
     ),
     dict(
-        slug="swimetrics", name="Swimetrics", year=2026,
+        # Rinominata da Swimetrics (2026-11): lo slug resta, l'app e version.json lo usano.
+        slug="swimetrics", name="SwimClarity", year=2026,
         appstore="https://apps.apple.com/app/id6761785509",
         c1="#0369a1", c2="#38bdf8",
         cat={"en": "Sports", "it": "Sport"},
         desc={
-            "en": "Advanced swim tracking: distance, pace, SWOLF, stroke rate and long-term trends, with Apple Watch and Health.",
-            "it": "Monitoraggio avanzato del nuoto: distanza, passo, SWOLF, frequenza di bracciata e andamento nel tempo, con Apple Watch e Salute.",
+            "en": "Swim tracking for Apple Watch: sets grouped like a coach writes them, pace, SWOLF, records for every stroke and a monthly km challenge with friends.",
+            "it": "Monitoraggio del nuoto per Apple Watch: set raggruppati come li scrive un allenatore, passo, SWOLF, record per ogni stile e una sfida mensile dei km con gli amici.",
         },
         app_langs=DOC_LANGS,
     ),

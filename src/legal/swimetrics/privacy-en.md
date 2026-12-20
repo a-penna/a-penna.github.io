@@ -1,134 +1,133 @@
-# Privacy Policy  
-**Swimetrics**
+# Privacy Policy – SwimClarity
 
-*Last updated: 07/04/2026*
+**Last updated: 21 December 2026**
 
----
+## In brief
 
-## 1. Data Controller  
-The data controller is **Swimetrics**.  
-Contact: **alessandro_penna@icloud.com**
+- You don't need to create an account.
+- Your workout data stays on your iPhone.
+- You can join the Monthly Challenge by choosing to share only the total number of kilometres you have swum.
+- There are no ads, analytics tools or tracking.
+- Purchases are handled by Apple and verified through RevenueCat.
+- You can manage your data and withdraw your consent.
 
----
+## 1. Who handles your data
 
-## 2. Types of Data Collected  
+SwimClarity, previously known as Swimetrics, is developed by Alessandro Penna, an independent developer and natural person based in Italy, who is the data controller.
 
-Swimetrics processes only data voluntarily provided by the user or technical data necessary for the functioning of the App, including:
+For any privacy-related questions, you can email [alessandro_penna@icloud.com](mailto:alessandro_penna@icloud.com).
 
-- data related to swimming sessions (time, distance, pace, laps, stroke, etc.);
-- derived metrics (e.g. SWOLF, stroke rate, statistics and trends);
-- heart rate data, if available;
-- data imported from **Apple Watch** or the **Health app (Apple Health)**, with user consent;
-- data manually entered by the user;
-- app preferences and settings;
-- technical information necessary for subscription management.
+## 2. How SwimClarity works
 
----
+You don't need an account, and the developer does not operate servers to collect your data.
 
-## 3. Data Processing Methods  
+The app contains no ads or analytics tools, does not sell your data, does not profile you and does not track you across apps. It therefore does not request Apple's App Tracking Transparency (ATT) permission.
 
-All personal data:
+## 3. Apple Health data (HealthKit)
 
-- are processed **locally on the user’s device**;
-- are not transmitted to servers owned by Swimetrics;
-- are not used for profiling or marketing purposes.
+With your permission, SwimClarity reads Apple Health data to show you your swimming workouts and statistics. Access is read-only: the app never writes or modifies any data in Apple Health.
 
-Swimetrics **does not have remote access to the user’s personal data**.
+The data accessed includes:
 
----
+- Swimming workouts, including the workout history you authorise during initial setup.
+- Distances, pool lengths, times, swimming styles, stroke counts and SWOLF.
+- Heart rate and calories.
+- GPS routes for open-water swims.
 
-## 4. Data from Apple Health  
+This data stays on your iPhone. It is not sent to the developer, RevenueCat or GitHub, or used for advertising. You can choose to share your data through CSV export or share only your total distance in kilometres through the Monthly Challenge, as described in sections 5 and 6.
 
-If the user chooses to integrate Swimetrics with **Apple Health**:
+You can revoke access to Apple Health at any time in your iOS settings.
 
-- data is accessed only with explicit user authorization;
-- data is used solely to provide app functionality;
-- data **is not shared with third parties** nor used for advertising purposes.
+**Legal basis:** explicit consent (Articles 6(1)(a) and 9(2)(a) GDPR).
 
-Swimetrics does not write data to Apple Health without explicit user consent.
+## 4. Data stored on your iPhone
 
----
+The information you enter and your preferences are stored only on your device, without iCloud synchronisation.
 
-## 5. Payments and Subscriptions  
+The app stores:
 
-Payment and subscription data are handled exclusively by:
+- Manually entered sessions, including your current draft so you don't lose it if the app closes.
+- Corrections to your sessions.
+- Custom swimming styles and preferences.
 
-- **Apple**, via In-App Purchases;
-- **RevenueCat**, as a technical intermediary for subscription management.
+The app also stores some information related to your subscription and your use of Premium features locally on your iPhone. Some of this information may remain on your device even after reinstalling the app.
 
-RevenueCat may process **limited technical information** related to subscriptions (e.g. subscription status, purchase events, timestamps), solely to ensure proper app functionality.
+## 5. CSV export
 
-Such data is associated with pseudonymized identifiers and **does not allow direct user identification**.
+If you wish, you can export your sessions to a CSV file. The file is created on your iPhone and shared only to the destination you choose.
 
-Swimetrics **does not collect or store payment data**.
+## 6. Monthly Challenge and Game Center
 
----
+Joining the Monthly Challenge is optional. If you participate, SwimClarity sends Apple Game Center only the total number of kilometres you have swum during the four-week period, calculated from workouts recorded with Apple Watch.
 
-## 6. Purpose of Data Processing  
+Your total appears alongside your Game Center nickname on the friends leaderboard and the global top 100 leaderboard. No heart rate, pace, GPS routes or individual session details are sent.
 
-Data is used exclusively to:
+With your permission, the app reads your Game Center friends list to show you the friends leaderboard, without sending it to the developer. It also reads the final leaderboard from the previous period to show you your result.
 
-- provide app functionality;
-- display workouts, statistics, and progress;
-- generate insights and analysis of swimming sessions;
-- manage access to and operation of the app.
+You can leave the challenge at any time. The app will stop submitting scores, but previously submitted scores will remain on Game Center until the end of the period and cannot decrease.
 
-### Information Limitations  
+**Legal basis:** consent (Article 6(1)(a) GDPR).
 
-The information and insights provided by Swimetrics are intended solely for informational and swimming performance analysis purposes.
+Game Center is an Apple service: [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
 
-Swimetrics does not provide medical advice and is not intended for the diagnosis, prevention, monitoring, treatment, or cure of any medical condition.
+## 7. Purchases and subscriptions
 
-Users should consult a qualified healthcare professional before making decisions related to their health.
+You can purchase a monthly subscription, an annual subscription or lifetime access with a one-time payment. Apple handles payments: SwimClarity cannot see your card details or other payment information.
 
----
+To verify your purchases, the app uses RevenueCat, Inc. (United States), which processes:
 
-## 7. Legal Basis  
+- A technical identifier generated by the app.
+- Purchase and subscription status.
+- Purchases made and their dates.
 
-Data processing is based on:
+The identifier is not associated with your name or email address, but it is pseudonymous and may constitute personal data under the GDPR.
 
-- user consent;
-- contractual necessity;
-- legitimate interest in ensuring proper app functionality.
+RevenueCat acts as a data processor. Transfers to the United States are protected by Standard Contractual Clauses.
 
----
+**Legal basis:** performance of a contract (Article 6(1)(b) GDPR).
 
-## 8. Data Retention  
+[RevenueCat Privacy Policy](https://www.revenuecat.com/privacy/) · [Data Processing Agreement (DPA)](https://www.revenuecat.com/dpa) · [Apple Privacy Policy](https://www.apple.com/legal/privacy/).
 
-Data is stored exclusively on the user’s device until:
+## 8. Update checks
 
-- manual deletion;
-- app uninstallation.
+Each time SwimClarity launches, it downloads the public `version.json` file from a-penna.github.io (GitHub Pages) to check whether updates are available.
 
----
+The app adds no personal data to the request. However, GitHub may log your IP address, as is usual with web requests.
 
-## 9. User Rights  
+**Legal basis:** legitimate interest in checking for available updates (Article 6(1)(f) GDPR).
 
-Users have the right to:
+[GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-- access their data;
-- modify or delete it;
-- withdraw consent at any time;
-- request data deletion.
+## 9. Data retention and deletion
 
-These rights can be exercised directly within the app.
+Your local data remains on your device until you delete it.
 
----
+You can delete individual sessions or uninstall the app to remove local data, subject to any iOS backups and the exceptions described in section 4.
 
-## 10. Security  
+Apple, RevenueCat and GitHub retain the data they handle according to their respective policies.
 
-Swimetrics implements appropriate technical measures to protect data stored locally on the user’s device.
+## 10. Your rights
 
----
+SwimClarity does not require an account, and the developer has no access to the data stored on your iPhone. You can manage this data directly in the app or through your iOS settings.
 
-## 11. Changes to this Privacy Policy  
+The GDPR (Articles 15–21) grants you the following rights, where applicable:
 
-This Privacy Policy may be updated at any time.  
-Changes take effect upon publication.
+- Access to your data.
+- Rectification and erasure.
+- Restriction of processing.
+- Data portability.
+- Objection to processing.
 
----
+You can withdraw your consent at any time, without affecting the lawfulness of processing carried out before withdrawal (Article 7 GDPR).
 
-## 12. Contact  
+To exercise your rights, you can email [alessandro_penna@icloud.com](mailto:alessandro_penna@icloud.com). As the app does not require an account, it may not be possible to identify the data relating to you without additional information (Article 11 GDPR).
 
-For questions regarding this Privacy Policy:  
-**alessandro_penna@icloud.com**
+For data handled by Apple, RevenueCat or GitHub, you can also contact the respective services directly.
+
+You also have the right to lodge a complaint with the [Italian Data Protection Authority](https://www.garanteprivacy.it/) or another competent supervisory authority.
+
+## 11. Children, health and policy changes
+
+SwimClarity is not intended for children under 14. It is not a medical device and does not provide medical advice.
+
+This policy may be updated. The last updated date at the top indicates the applicable version.
