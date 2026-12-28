@@ -1,226 +1,109 @@
 # Privacy Policy di GPLive
 
-**Ultimo aggiornamento: 11 agosto 2026**
+**Ultimo aggiornamento: 28 dicembre 2026**
+
+Questa informativa spiega quali dati utilizza l'app per iPhone **GPLive**, per quali scopi e quali sono i tuoi diritti.
+
+GPLive funziona senza account, senza pubblicità e senza tracciamento. I tuoi dati non vengono venduti, né usati per profilarti o per addestrare sistemi di intelligenza artificiale.
 
 ## 1. Titolare del trattamento
 
-Il Titolare del trattamento dei dati personali connessi all'utilizzo dell'applicazione **GPLive** è:
-
 **Alessandro Penna**  
 Italia  
 E-mail: [alessandro_penna@icloud.com](mailto:alessandro_penna@icloud.com)
 
-Per qualsiasi richiesta relativa alla presente Privacy Policy o all'esercizio dei diritti previsti dalla normativa applicabile in materia di protezione dei dati personali, l'utente può contattare il Titolare all'indirizzo sopra indicato.
+Puoi scrivere a questo indirizzo per qualsiasi domanda sulla privacy e per esercitare i tuoi diritti.
 
-## 2. Premessa
+## 2. Quali dati vengono utilizzati e perché
 
-GPLive è un'applicazione per dispositivi iOS destinata agli utenti in Italia che consente di individuare distributori GPL, visualizzarne la posizione e i prezzi disponibili, trovare i distributori più vicini o più convenienti e avviare la navigazione verso l'impianto selezionato.
+### Posizione
 
-GPLive è progettata secondo principi di minimizzazione dei dati, privacy by design e privacy by default.
+Con la tua autorizzazione, e solo mentre usi l'App, GPLive accede alla posizione del dispositivo per mostrarti i distributori GPL vicini, calcolare le distanze e pianificare i viaggi. Il Titolare non riceve la tua posizione e non crea una cronologia dei tuoi spostamenti.
 
-L'App non richiede la creazione di un account e non richiede all'utente di fornire nome, cognome, numero di telefono o altri dati identificativi per utilizzare le proprie funzionalità principali.
+Nelle impostazioni di iOS puoi scegliere tra posizione precisa e approssimativa o revocare l'autorizzazione in qualsiasi momento. Senza la posizione puoi comunque cercare un luogo a mano, ma alcune funzionalità potrebbero non essere disponibili.
 
-La posizione e le preferenze utilizzate dalle funzionalità principali dell'App sono, nei termini descritti nella presente informativa, elaborate localmente sul dispositivo. Il Titolare non crea una cronologia degli spostamenti dell'utente e non utilizza la posizione per finalità pubblicitarie o di profilazione.
+### Mappe, ricerca dei luoghi e percorsi
 
-## 3. Dati trattati
+Le mappe, la ricerca dei luoghi e il calcolo dei percorsi sono forniti da Apple. Per farli funzionare, l'App invia ad Apple il testo cercato, la zona visualizzata e, nella funzione “Percorso”, la partenza (che può essere la tua posizione attuale), le tappe, la destinazione, i punti di passaggio e i distributori valutati come soste. L'App non conserva i viaggi pianificati.
 
-### 3.1 Dati di posizione
+### Navigazione
 
-Con l'autorizzazione dell'utente, GPLive può accedere alla posizione del dispositivo mentre l'App è in uso.
+Quando avvii la navigazione, GPLive comunica all'applicazione che hai scelto (Apple Maps, Google Maps o Waze) i dati necessari per il viaggio: la destinazione e, se previsti, la partenza, le tappe, le soste e i punti di passaggio. Da quel momento vale l'informativa sulla privacy di quell'applicazione.
 
-A seconda delle impostazioni di iOS e della scelta dell'utente, il sistema operativo può fornire all'App una posizione precisa oppure approssimativa.
+### Preferenze salvate sul dispositivo
 
-La posizione viene utilizzata esclusivamente per consentire le funzionalità richieste dall'utente, quali mostrare i distributori GPL nelle vicinanze, calcolare distanze indicative, individuare gli impianti più vicini o più convenienti e facilitare l'avvio della navigazione verso il distributore selezionato.
+I distributori preferiti, il navigatore scelto, i dati dell'auto, le opzioni di viaggio e lo stato di utilizzo di alcune funzionalità sono salvati sul dispositivo e non vengono inviati al Titolare.
 
-GPLive non trasmette la posizione dell'utente a server gestiti dal Titolare e non conserva su propri sistemi una cronologia delle posizioni o degli spostamenti.
+### Acquisti e abbonamenti
 
-L'autorizzazione alla localizzazione può essere modificata o revocata in qualsiasi momento tramite le impostazioni di iOS. In assenza dell'autorizzazione, alcune funzionalità basate sulla posizione potrebbero non essere disponibili oppure richiedere un'interazione manuale da parte dell'utente.
+I pagamenti, i rinnovi e le cancellazioni sono gestiti da Apple. Il Titolare non riceve i dati della tua carta né altri dati di pagamento.
 
-### 3.2 Informazioni memorizzate sul dispositivo
+Per attivare e ripristinare le funzionalità Premium, GPLive utilizza **RevenueCat**, che tratta per conto del Titolare un identificatore tecnico, informazioni sul dispositivo e sul sistema operativo, il prodotto acquistato, le transazioni Apple e lo stato dell'abbonamento con le relative date. Questi dati servono a gestire gli abbonamenti e a elaborare statistiche sul loro andamento.
 
-Per offrire alcune funzionalità e ricordare le preferenze dell'utente, GPLive può memorizzare localmente sul dispositivo informazioni quali i distributori preferiti, l'applicazione di navigazione selezionata e lo stato di utilizzo di alcune funzionalità dell'App.
+### Aggiornamento dei prezzi
 
-Tali informazioni rimangono sul dispositivo dell'utente e non vengono trasmesse al Titolare.
+GPLive scarica i dati e i loghi dei distributori direttamente dai server delle fonti elencate al punto 8. Le richieste non contengono la tua posizione, le tue preferenze o i distributori che visualizzi. Come in ogni connessione a Internet, questi server possono ricevere il tuo indirizzo IP e altri dati tecnici, che trattano secondo le proprie informative.
 
-### 3.3 Dati relativi agli acquisti e agli abbonamenti
+### Controllo degli aggiornamenti
 
-GPLive offre funzionalità Premium attraverso acquisti in-app e abbonamenti.
+Per avvisarti quando c'è una nuova versione, GPLive scarica a ogni apertura un piccolo file pubblico da a-penna.github.io (GitHub Pages). La richiesta non contiene dati su di te o sul tuo utilizzo dell'App, ma GitHub può ricevere il tuo indirizzo IP e altri dati tecnici ([informativa sulla privacy](https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement)).
 
-I pagamenti vengono elaborati da Apple tramite il sistema In-App Purchase dell'App Store. Apple gestisce direttamente il pagamento, la fatturazione, i rinnovi e gli strumenti di pagamento utilizzati dall'utente.
+### Assistenza
 
-Il Titolare non riceve né conserva numeri di carte di credito, dati bancari o altre credenziali complete di pagamento.
+Se scrivi al Titolare, il tuo indirizzo e-mail e il contenuto del messaggio vengono usati solo per risponderti.
 
-GPLive utilizza **RevenueCat** per la gestione tecnica degli abbonamenti e per verificare il diritto dell'utente ad accedere alle funzionalità Premium.
+## 3. Base giuridica
 
-A tal fine, RevenueCat può trattare informazioni tecniche e relative agli acquisti, quali un identificatore tecnico dell'utente dell'App, informazioni sul dispositivo e sul sistema operativo, informazioni relative al prodotto acquistato, ricevute o informazioni sulle transazioni Apple, stato dell'abbonamento, rinnovi, scadenze e informazioni temporali relative all'utilizzo o agli eventi di acquisto.
+I trattamenti si basano, ai sensi dell'articolo 6 del Regolamento (UE) 2016/679 (“GDPR”):
 
-Tali informazioni vengono utilizzate esclusivamente per la gestione tecnica degli acquisti, degli abbonamenti, del ripristino degli acquisti e delle funzionalità Premium.
+- sul tuo **consenso**, per l'accesso alla posizione;
+- sull'**esecuzione del servizio** che richiedi, per le funzionalità dell'App, gli acquisti e l'assistenza;
+- sul **legittimo interesse** del Titolare, per le statistiche sugli abbonamenti, la sicurezza e la tutela dei propri diritti;
+- sugli **obblighi di legge**, quando applicabili.
 
-RevenueCat agisce, per i dati degli utenti finali trattati per conto del Titolare, quale responsabile del trattamento secondo i termini applicabili al servizio.
+L'App non prende decisioni automatizzate che producano effetti giuridici o comunque significativi su di te.
 
-### 3.4 Dati forniti volontariamente per assistenza o richieste
+## 4. Chi riceve i dati
 
-Qualora l'utente contatti il Titolare tramite e-mail, potranno essere trattati l'indirizzo e-mail utilizzato, il contenuto della comunicazione e le eventuali ulteriori informazioni che l'utente scelga volontariamente di fornire.
+I dati sono comunicati soltanto ai servizi necessari per le funzionalità descritte sopra:
 
-Tali dati vengono utilizzati esclusivamente per rispondere alla richiesta, fornire assistenza, gestire eventuali richieste relative agli acquisti o consentire l'esercizio dei diritti previsti dalla normativa sulla protezione dei dati personali.
+- **Apple**, per mappe, percorsi, acquisti e abbonamenti ([informativa sulla privacy](https://www.apple.com/it/legal/privacy/));
+- **RevenueCat, Inc.**, responsabile del trattamento per la gestione degli abbonamenti ([informativa sulla privacy](https://www.revenuecat.com/privacy/));
+- **Google Maps** o **Waze**, solo se li scegli per la navigazione.
 
-L'utente è invitato a non trasmettere informazioni non necessarie rispetto alla richiesta effettuata.
+RevenueCat ha sede negli Stati Uniti. Il trasferimento dei dati è regolato dal suo accordo sul trattamento dei dati, che prevede le Clausole Contrattuali Standard approvate dalla Commissione europea. Gli altri servizi applicano le garanzie indicate nelle rispettive informative.
 
-## 4. Finalità del trattamento
+## 5. Conservazione
 
-I dati trattati nell'ambito di GPLive vengono utilizzati esclusivamente per consentire il funzionamento dell'App e l'erogazione dei servizi richiesti dall'utente.
+- **Dati sul dispositivo:** restano finché non li elimini o disinstalli l'App, salvo eventuali backup gestiti da iOS.
+- **Dati sugli abbonamenti:** sono conservati da RevenueCat per il tempo necessario a gestire il servizio e rispettare gli obblighi di legge. Puoi chiederne la cancellazione al Titolare.
+- **E-mail di assistenza:** sono conservate per il tempo necessario a gestire la richiesta e, se serve, a rispettare obblighi di legge o tutelare i diritti del Titolare.
 
-In particolare, la posizione viene utilizzata per individuare distributori nelle vicinanze, calcolare distanze e fornire le funzionalità di ricerca basate sulla posizione. Le informazioni memorizzate localmente vengono utilizzate per ricordare le preferenze dell'utente e gestire alcune funzionalità dell'App. Le informazioni relative agli acquisti vengono utilizzate per gestire gli abbonamenti, verificare lo stato Premium e consentire il ripristino degli acquisti.
+## 6. Sicurezza
 
-I dati eventualmente comunicati dall'utente tramite e-mail vengono utilizzati per fornire assistenza e rispondere alle richieste ricevute.
+GPLive riduce al minimo i dati trattati e ne mantiene il più possibile sul dispositivo. Il Titolare adotta misure ragionevoli per proteggerli, ma nessun sistema informatico può garantire una sicurezza assoluta.
 
-Il Titolare non utilizza i dati trattati attraverso GPLive per pubblicità comportamentale, marketing diretto, profilazione commerciale, vendita di dati personali o addestramento di sistemi di intelligenza artificiale.
+## 7. I tuoi diritti
 
-GPLive non effettua processi decisionali automatizzati o attività di profilazione idonei a produrre effetti giuridici o analogamente significativi sull'utente.
+Nei casi previsti dal GDPR puoi chiedere l'accesso ai tuoi dati, la loro rettifica, cancellazione o portabilità, la limitazione del trattamento, oppure opporti a esso. Puoi anche revocare il consenso in qualsiasi momento, senza effetti sui trattamenti già effettuati.
 
-## 5. Dati di pagamento e abbonamenti
+Per farlo, scrivi all'indirizzo indicato al punto 1. I dati salvati soltanto sul dispositivo non sono accessibili al Titolare: puoi gestirli direttamente dall'App o disinstallandola.
 
-Gli acquisti e gli abbonamenti sottoscritti tramite GPLive sono soggetti ai sistemi e alle condizioni dell'App Store.
+Hai inoltre il diritto di presentare un reclamo all'autorità per la protezione dei dati del Paese in cui vivi, lavori o ritieni sia avvenuta la violazione.
 
-Apple gestisce direttamente le informazioni finanziarie e di pagamento dell'utente. Il Titolare non ha accesso ai dati completi degli strumenti di pagamento utilizzati.
+## 8. Fonti dei dati sui carburanti
 
-RevenueCat riceve e tratta esclusivamente le informazioni necessarie alla gestione tecnica dello stato degli acquisti e degli abbonamenti, nei limiti descritti nella presente Privacy Policy.
+I distributori e i prezzi provengono dai dati pubblicati dalle autorità di ciascun Paese:
 
-La cancellazione di un abbonamento deve essere effettuata attraverso gli strumenti messi a disposizione da Apple.
+- **Croazia:** Ministarstvo gospodarstva, [Cijene goriva](https://mzoe-gor.hr/);
+- **Francia:** Ministère de l'Économie – DGCCRF, [Prix des carburants en France](https://data.economie.gouv.fr/explore/dataset/prix-des-carburants-en-france-flux-instantane-v2/), [Licence Ouverte 2.0 (Etalab)](https://www.etalab.gouv.fr/wp-content/uploads/2017/04/ETALAB-Licence-Ouverte-v2.0.pdf);
+- **Italia:** Ministero delle Imprese e del Made in Italy (MIMIT), [Carburanti – Prezzi praticati e anagrafica degli impianti](https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti), [Italian Open Data License 2.0 (IODL 2.0)](https://www.dati.gov.it/content/italian-open-data-license-v20);
+- **Portogallo:** Direção-Geral de Energia e Geologia (DGEG), [Preços dos Combustíveis Online](https://precoscombustiveis.dgeg.gov.pt/);
+- **Slovenia:** Ministrstvo za gospodarstvo, [goriva.si](https://goriva.si/);
+- **Spagna:** Ministerio para la Transición Ecológica, [Geoportal de Gasolineras](https://geoportalgasolineras.es/).
 
-## 6. Base giuridica del trattamento
+GPLive è un'app indipendente: non è affiliata a questi enti né ai rispettivi Governi, e non è da loro approvata o sponsorizzata. Prima di fare rifornimento, verifica presso il distributore il prezzo, la disponibilità del GPL e l'apertura.
 
-Ove applicabile ai sensi del Regolamento (UE) 2016/679 (“GDPR”), i trattamenti descritti nella presente informativa si fondano sulle basi giuridiche previste dalla normativa applicabile.
+## 9. Modifiche
 
-L'accesso alla posizione del dispositivo avviene previa autorizzazione dell'utente e, ove necessario, sulla base del consenso ai sensi dell'articolo 6, paragrafo 1, lettera a), del GDPR. Tale autorizzazione può essere revocata in qualsiasi momento tramite le impostazioni di iOS.
-
-I trattamenti necessari a fornire le funzionalità richieste dall'utente e a gestire gli acquisti e gli abbonamenti si fondano, ove applicabile, sull'esecuzione del servizio o del rapporto contrattuale ai sensi dell'articolo 6, paragrafo 1, lettera b), del GDPR.
-
-Il trattamento delle richieste di assistenza può fondarsi sull'esecuzione del servizio richiesto dall'utente o, a seconda della natura della richiesta, sul legittimo interesse del Titolare a fornire assistenza e gestire correttamente i rapporti con gli utenti.
-
-Il trattamento eventualmente necessario per adempiere a obblighi previsti dalla legge si fonda sull'articolo 6, paragrafo 1, lettera c), del GDPR.
-
-Ove necessario, le attività dirette a garantire la sicurezza, prevenire abusi e tutelare i diritti del Titolare possono fondarsi sul legittimo interesse ai sensi dell'articolo 6, paragrafo 1, lettera f), del GDPR, nel rispetto dei diritti e delle libertà fondamentali degli interessati.
-
-## 7. Conservazione dei dati
-
-GPLive non conserva sui sistemi del Titolare la posizione dell'utente né una cronologia dei suoi spostamenti.
-
-Le preferenze e le altre informazioni memorizzate localmente sul dispositivo rimangono disponibili fino alla loro eliminazione da parte dell'utente, alla cancellazione dei dati dell'App o alla disinstallazione dell'applicazione, fatti salvi gli eventuali meccanismi di conservazione o backup gestiti autonomamente dal sistema operativo.
-
-Le informazioni relative agli acquisti e agli abbonamenti trattate tramite RevenueCat vengono conservate per il periodo necessario alla fornitura del servizio e alla gestione degli acquisti, secondo i termini contrattuali applicabili e gli eventuali obblighi di legge. L'utente può inoltre richiedere al Titolare la cancellazione dei dati trattati per suo conto tramite RevenueCat, nei limiti previsti dalla normativa applicabile.
-
-Le informazioni relative agli acquisti gestite autonomamente da Apple sono conservate secondo le condizioni e le politiche applicabili ai servizi Apple.
-
-Le comunicazioni inviate volontariamente dall'utente per assistenza vengono conservate per il tempo necessario a gestire la richiesta e, successivamente, nella misura eventualmente necessaria per adempiere a obblighi di legge o tutelare i diritti del Titolare.
-
-## 8. Comunicazione dei dati e soggetti terzi
-
-Il Titolare non vende, concede in licenza, affitta o commercializza i dati personali degli utenti.
-
-Per il funzionamento di determinate funzionalità, alcuni dati possono essere trattati da soggetti terzi.
-
-**RevenueCat, Inc.** tratta per conto del Titolare le informazioni tecniche e relative agli acquisti necessarie alla gestione degli abbonamenti e delle funzionalità Premium.
-
-**Apple** gestisce autonomamente l'App Store, gli acquisti in-app, gli abbonamenti e i relativi sistemi di pagamento. L'utilizzo di servizi Apple, compresi quelli relativi alle mappe e alla navigazione, è inoltre soggetto alle condizioni e alle politiche privacy di Apple.
-
-Quando l'utente sceglie di aprire un'applicazione esterna di navigazione, quale Google Maps o Waze, GPLive può comunicare al servizio selezionato le informazioni necessarie a identificare la destinazione e avviare la navigazione. A partire da tale momento, il trattamento effettuato dall'applicazione esterna è disciplinato dalla relativa informativa sulla privacy e dalle condizioni del relativo fornitore.
-
-Il Titolare non utilizza servizi pubblicitari o sistemi finalizzati al tracciamento dell'utente tra applicazioni o siti web di soggetti diversi.
-
-## 9. Trasferimenti internazionali
-
-Alcuni fornitori utilizzati per il funzionamento dell'App possono trattare dati personali al di fuori dello Spazio Economico Europeo.
-
-In particolare, RevenueCat, Inc. ha sede negli Stati Uniti e utilizza infrastrutture situate negli Stati Uniti per il trattamento di informazioni relative agli utenti finali.
-
-Quando il trattamento di dati personali comporta un trasferimento verso un Paese per il quale non sia applicabile una decisione di adeguatezza, il trasferimento avviene sulla base delle garanzie previste dalla normativa applicabile.
-
-Il Data Processing Addendum di RevenueCat prevede, per i trasferimenti soggetti alla normativa europea, l'utilizzo delle Clausole Contrattuali Standard approvate dalla Commissione europea.
-
-La posizione dell'utente non viene trasmessa dal Titolare a propri server situati al di fuori dello Spazio Economico Europeo.
-
-L'eventuale trattamento effettuato autonomamente da Apple, Google o Waze a seguito dell'utilizzo dei rispettivi servizi è disciplinato dalle relative informative e garanzie in materia di trasferimenti internazionali.
-
-## 10. Servizi di localizzazione e navigazione
-
-GPLive richiede l'accesso alla posizione esclusivamente quando tale informazione è necessaria per fornire le funzionalità basate sulla vicinanza geografica.
-
-L'App non richiede l'accesso continuativo alla posizione in background per le funzionalità descritte nella presente Privacy Policy.
-
-L'utente può negare l'accesso alla posizione oppure limitarne la precisione attraverso le impostazioni messe a disposizione da iOS.
-
-Quando viene avviata la navigazione tramite un'applicazione esterna, l'applicazione selezionata può richiedere autonomamente l'accesso alla posizione e trattare i relativi dati secondo le proprie condizioni e la propria Privacy Policy.
-
-## 11. Fonte dei dati relativi ai carburanti
-
-GPLive utilizza dati pubblici relativi agli impianti di distribuzione e ai prezzi dei carburanti pubblicati dal **Ministero delle Imprese e del Made in Italy (MIMIT)**.
-
-Il dataset è pubblicato dal MIMIT e messo a disposizione con licenza **Italian Open Data License 2.0 (IODL 2.0)**.
-
-Per scaricare i dataset e i loghi dei distributori, GPLive effettua richieste HTTPS verso i server del MIMIT. Tali richieste non contengono la posizione GPS, le preferenze o i distributori visualizzati dall'utente.
-
-Tuttavia, durante la connessione, i server del MIMIT possono ricevere automaticamente l'indirizzo IP e altri dati tecnici, quali la data e l'ora della richiesta, la risorsa richiesta e il relativo codice di risposta. 
-Il MIMIT tratta autonomamente questi dati per finalità statistiche, di sicurezza e di corretto funzionamento dei propri servizi. Il Titolare di GPLive non riceve tali log e non li utilizza per identificare, localizzare o profilare l'utente.
-
-Informativa sul trattamento dei dati da parte del MIMIT:
-
-[Informativa privacy MIMIT](https://www.mimit.gov.it/it/privacy-sito)
-Dataset ufficiale:
-
-[Carburanti – Prezzi praticati e anagrafica degli impianti](https://www.mimit.gov.it/it/open-data/elenco-dataset/carburanti-prezzi-praticati-e-anagrafica-degli-impianti)
-
-Licenza:
-
-[Italian Open Data License 2.0 – IODL 2.0](https://www.dati.gov.it/content/italian-open-data-license-v20)
-
-GPLive è un'applicazione indipendente e non è affiliata, approvata, sponsorizzata o gestita dal Ministero delle Imprese e del Made in Italy o dal Governo italiano.
-
-I prezzi e le informazioni sugli impianti mostrati nell'App derivano dai dati pubblici disponibili. L'utente è invitato a verificare direttamente presso il distributore il prezzo effettivamente praticato, la disponibilità del GPL e l'operatività dell'impianto prima di effettuare il rifornimento.
-
-## 12. Sicurezza
-
-Il Titolare adotta misure tecniche e organizzative ragionevoli e proporzionate alla natura del trattamento, al fine di ridurre il rischio di accesso non autorizzato, perdita, alterazione o divulgazione indebita dei dati personali.
-
-GPLive è progettata per limitare il trattamento dei dati personali a quanto necessario per fornire le proprie funzionalità e per mantenere localmente sul dispositivo le informazioni che non richiedono un trattamento remoto.
-
-Nessun sistema informatico può tuttavia garantire un livello assoluto di sicurezza.
-
-La sicurezza delle informazioni conservate localmente dipende anche dalle misure di protezione del dispositivo e del sistema operativo utilizzate dall'utente.
-
-## 13. Diritti dell'interessato
-
-Nei casi e nei limiti previsti dal GDPR, l'utente può esercitare i diritti riconosciuti dagli articoli 15 e seguenti del Regolamento, compresi il diritto di accesso ai propri dati personali, di rettifica, di cancellazione, di limitazione del trattamento, di opposizione e di portabilità, ove applicabile.
-
-Qualora il trattamento sia basato sul consenso, l'utente può revocare tale consenso in qualsiasi momento, senza pregiudicare la liceità del trattamento effettuato prima della revoca.
-
-Le autorizzazioni relative alla posizione possono essere gestite direttamente attraverso le impostazioni di iOS.
-
-Per esercitare i diritti relativi ai dati trattati dal Titolare o per suo conto, compresi gli eventuali dati gestiti tramite RevenueCat, è possibile scrivere a:
-
-[alessandro_penna@icloud.com](mailto:alessandro_penna@icloud.com)
-
-Poiché la posizione, le preferenze e altre informazioni indicate nella presente informativa possono rimanere esclusivamente sul dispositivo dell'utente, il Titolare non dispone materialmente di tali dati e non è quindi in grado di accedervi, modificarli o cancellarli a distanza. L'utente può gestire tali informazioni direttamente attraverso l'App, le impostazioni del dispositivo o la disinstallazione dell'App, a seconda dei casi.
-
-L'utente ha inoltre il diritto di proporre reclamo all'autorità di controllo competente.
-
-Per gli utenti in Italia, l'autorità competente è il **Garante per la protezione dei dati personali**:
-
-[https://www.garanteprivacy.it/](https://www.garanteprivacy.it/)
-
-
-## 14. Modifiche alla presente Privacy Policy
-
-Il Titolare può aggiornare la presente Privacy Policy per tenere conto di modifiche normative, tecniche, funzionali o relative ai servizi utilizzati da GPLive.
-
-La versione aggiornata sarà pubblicata alla presente pagina. La data indicata nella voce **“Ultimo aggiornamento”** consente di identificare la versione vigente dell'informativa.
-
-In caso di modifiche sostanziali che incidano significativamente sulle modalità di trattamento dei dati personali, potranno essere adottate modalità informative ulteriori adeguate alle circostanze.
-
-## 15. Contatti
-
-Per qualsiasi domanda relativa alla presente Privacy Policy, al trattamento dei dati personali o all'esercizio dei diritti previsti dalla normativa applicabile, è possibile contattare:
-
-**Alessandro Penna**  
-Italia  
-E-mail: [alessandro_penna@icloud.com](mailto:alessandro_penna@icloud.com)
+Questa informativa può essere aggiornata se cambiano l'App, i servizi utilizzati o le norme. La versione in vigore è sempre quella pubblicata in questa pagina, con la data dell'ultimo aggiornamento. Le modifiche rilevanti potranno essere segnalate anche con altri mezzi adeguati.
