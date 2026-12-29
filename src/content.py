@@ -27,14 +27,14 @@ APPS = [
     ),
     dict(
         slug="gplive", name="GPLive", year=2026,
-        appstore="https://apps.apple.com/it/app/id6797024859",
+        appstore="https://apps.apple.com/app/id6797024859",
         c1="#15803d", c2="#4ade80",
-        cat={"en": "Navigation · Italy only", "it": "Navigazione · Solo Italia"},
+        cat={"en": "Navigation", "it": "Navigazione"},
         desc={
-            "en": "LPG stations across Italy on a map: compare prices and start navigation in a tap.",
-            "it": "I distributori GPL di tutta Italia su una mappa: confronta i prezzi e avvia la navigazione con un tocco.",
+            "en": "LPG stations in Italy, France, Spain, Portugal, Croatia and Slovenia: compare prices, plan trips knowing where to refuel and start navigation in a tap.",
+            "it": "I distributori GPL di Italia, Francia, Spagna, Portogallo, Croazia e Slovenia: confronta i prezzi, pianifica i viaggi sapendo dove fare rifornimento e avvia la navigazione con un tocco.",
         },
-        app_langs=["it"],
+        app_langs=["it", "en", "fr", "es", "pt", "hr", "sl"],
     ),
     dict(
         slug="siglume", name="SigLume", year=2026,
